@@ -1,0 +1,49 @@
+# Models
+models/
+*.pt
+*.pth
+*.bin
+*.safetensors
+
+# Datasets (top-level only; do NOT match scripts/data/)
+/data/
+data/sft/triplets.parquet
+
+# Evaluation result artifacts (large debug dumps stay local; small JSON reports
+# under legacy/results/ are tracked so reviewers can reproduce reported numbers).
+
+# Training logs and SwanLab local cache
+logs/
+swanlog/
+
+
+# Hydra runtime outputs
+outputs/
+
+
+# Vendored verl-latest (cloned for reference, ~250MB; project ships only patches)
+vendor/verl-latest/
+
+
+# Reference PDFs (large, redistributable elsewhere; ocs may also host personal docs)
+*.pdf
+
+# Personal interview / docs that aren't part of public repo
+docs/INTERVIEW.md
+docs/INTERVIEW.md
+
+.codex/
+
+# Python
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*$py.class
+.env
+venv/
+.venv/
+env/
+.pytest_cache/
+
+# OS
+.DS_Store
